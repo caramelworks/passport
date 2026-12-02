@@ -1,0 +1,16 @@
+{
+  "name": "caramel/passport",
+  "version": "0.1.0",
+  "description": "Full OAuth2 server for Caramel: authorization codes, client credentials, personal access tokens, refresh tokens, and scope management",
+  "require": {
+    "openssl": "*"
+  },
+  "providers": ["caramel::passport::PassportServiceProvider"],
+  "config": "config.hpp",
+  "migrations": [
+    "create_oauth_clients_table",
+    "create_oauth_access_tokens_table",
+    "create_oauth_refresh_tokens_table",
+    "create_oauth_auth_codes_table"
+  ]
+}
